@@ -1,0 +1,6 @@
+supplier_id,supplier_name,lead_time,cost,past_orders,reliability
+1,Supplier A,3,100,200,0.85
+2,Supplier B,5,95,180,0.9
+3,Supplier C,2,110,220,0.75
+4,Supplier D,4,105,150,0.8
+5,Supplier E,6,98,170,0.92
